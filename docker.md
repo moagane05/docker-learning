@@ -9,4 +9,8 @@ Specifies the base image to use for the Docker image.
 ### run
 Executes commands in the container. 
 ### copy
-Copies files from the host machine into the container.
+Copies files from the host machine into the container. 
+### workdir
+sets the working directory for subsequent instructions.
+### cmd 
+specifies the command to run when the container starts.
